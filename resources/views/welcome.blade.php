@@ -17,6 +17,6 @@
             <tread>
                 <tr>
                     <th colspan="2">
-                        <h1>Workshop #HTML-FORMghghjgfjhd>
+                        <h1>Workshop #HTML-FORM>
 
 
