@@ -1,6 +1,84 @@
 /*
 file:mycss.css
 */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap');
+
+/* ฟอนต์ */
+body, input, textarea, select, button {
+    font-family: 'Prompt', sans-serif;
+}
+
+/* พื้นหลังไล่เฉดสีพระอาทิตย์ตก และตัวหนังสือทั้งหน้า */
+body {
+    margin: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 10px;
+    background: linear-gradient(180deg, #5b15f1, #a2e5fa 100%, #81c9db);
+    color: rgb(0, 0, 0);
+    font-size: 14px;
+}
+
+/* หัวข้อใหญ่อยู่ตรงกลาง */
 h1 {
-    color: gold;
+    margin: 0 0 10px;
+    text-align: center;
+    font-size: 26px;
+    color: rgb(255, 255, 255);
+}
+
+/* ฟอร์มอยู่ตรงกลาง เป็นกระจกแบบไอโฟน */
+form {
+    position: relative;
+    z-index: 1;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 20px 24px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(25px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* ระยะห่างในตาราง */
+td {
+    padding: 7px 10px;
+}
+
+/* ช่องกรอกข้อมูล */
+input, textarea, select {
+    background: rgba(255, 255, 255, 0.6);
+    color: #1f2a44;
+    border: none;
+    border-radius: 10px;
+    padding: 3px 10px;
+}
+
+textarea {
+    height: 36px;
+}
+
+/* ปุ่ม */
+button {
+    border: none;
+    border-radius: 20px;
+    padding: 5px 22px;
+    background: rgba(255, 255, 255, 0.7);
+    cursor: pointer;
+}
+
+/* เพนกวินกับลูกเจี๊ยบ */
+.pet {
+    position: fixed;
+    bottom: 40px;
+    font-size: 120px;
+}
+
+.penguin {
+    left: calc(47% - 310px);
+}
+
+.chick {
+    right: calc(47% - 310px);
 }
